@@ -1,0 +1,5 @@
+{
+  "name": "XRunners Game Lobby",
+  "description": "An interactive and visually stunning replica of an FPS game lobby screen for a fictional game called 'XRunners', built with React and Tailwind CSS. The UI is inspired by modern shooter games, featuring a dynamic layout with character display, player progression, and navigation menus.",
+  "requestFramePermissions": []
+}
